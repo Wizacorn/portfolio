@@ -76,7 +76,7 @@ let resumeData = {
         "MonthOfStarting":"Nov",
         "YearOfStarting": "2017",
         "MonthOfLeaving": "Jan",
-        "YearOfStart": "2020",
+        "YearOfLeaving": "2020",
         "Achievements":
             "- Perform requirements gathering, cost analysis, budgeting, and manage cross company projects\n" + "\n" +
             "- Architect and develop scalable, high performing and cost-effective solutions to meet requirements of projects\n" +

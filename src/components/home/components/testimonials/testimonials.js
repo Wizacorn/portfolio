@@ -1,5 +1,10 @@
 import React, { Component } from 'react';
 export default class Testimonials extends Component {
+  componentDidMount() {
+    if (window.jQuery && window.jQuery.fn.flexslider) {
+      window.jQuery('.flexslider').flexslider();
+    }
+  }
   render() {
     let resumeData = this.props.resumeData;
     return (

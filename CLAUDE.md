@@ -8,8 +8,7 @@ Personal portfolio website for Josue Rojas, a DevOps/Software Engineer. Built wi
 
 ## Tech Stack
 
-- **Framework**: React 16 (Create React App)
-- **UI Library**: Material-UI v4
+- **Framework**: React 18 (Vite)
 - **Routing**: React Router v5
 - **Styling**: CSS (default.css), Font Awesome, Fontello icons
 - **Backend**: AWS Amplify + AppSync (GraphQL API)
@@ -18,9 +17,9 @@ Personal portfolio website for Josue Rojas, a DevOps/Software Engineer. Built wi
 ## Commands
 
 ```bash
-npm start        # Start development server (http://localhost:3000)
-npm run build    # Production build
-npm test         # Run tests (Jest + React Testing Library)
+npm start           # Start Vite dev server (http://localhost:3000)
+npm run build       # Production build
+npm run preview     # Preview production build locally
 ```
 
 ## Project Structure
@@ -54,7 +53,7 @@ All visible portfolio content lives in `src/components/home/resumeData.js`. To u
 - **Language**: Plain JavaScript (no TypeScript)
 - **Components**: Functional and class components coexist; prefer functional for new work
 - **Naming**: camelCase for variables/functions, PascalCase for components and files that export a component
-- **CSS**: Global styles in `public/css/default.css`; component-level styles via Material-UI's `withStyles` or inline `style` props
+- **CSS**: Global styles in `public/css/default.css`; component-level styles via inline `style` props
 - **No linter config is present** — follow the existing style of surrounding code
 
 ## Conventions
